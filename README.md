@@ -2,7 +2,7 @@
 
 This tool is a mirror generator made in Blender+Python to help RoboCup Jr. teams simulate and iterate over their omnidirectional mirror designs.
 
-This is a tool that I rediscovered from my first year as ChaBots mentor between 2019 and 2020 that I decided to publish in case it might be of use to any other RoboCup Jr. teams out there.
+This is a tool that I rediscovered from my first year as ChaBots mentor between 2019 and 2020, and I decided to publish it in case it might be of use to any other RoboCup Jr. teams out there.
 
 # How to use this tool?
 
